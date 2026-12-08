@@ -6,10 +6,10 @@
 name: Gaurav Bhosale
 
 # Short bio or description (displayed in the header)
-# description: the profile of an engineer, researcher and software developer
+description: Research engineer working on computer vision, generative AI and 3D reconstruction
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
-avatar: images/me.jpg
+avatar: images/me.jpeg
 
 #
 # Flags below are optional
@@ -21,7 +21,7 @@ footer-links:
   email: 
   facebook:
   flickr:
-  github: grvbhosale97
+  github: grvbhosale
   instagram: 
   linkedin:
   pinterest:
